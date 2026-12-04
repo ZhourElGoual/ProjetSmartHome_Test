@@ -16,3 +16,5 @@ pfa__.net/vosk-model-small-fr-0.22/
 *.wav
 appsettings.json
 appsettings.Development.json
+*.csproj.user
+*.csproj.user
