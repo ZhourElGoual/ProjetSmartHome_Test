@@ -1,0 +1,18 @@
+# Tout ignorer à la racine
+/*
+
+# Sauf ces deux dossiers
+!/pfa__.net/
+!/pfa__.net.Tests/
+!/.gitignore
+
+# Fichiers générés .NET
+bin/
+obj/
+.vs/
+
+# Fichiers lourds ou sensibles du projet .NET
+pfa__.net/vosk-model-small-fr-0.22/
+*.wav
+appsettings.json
+appsettings.Development.json
