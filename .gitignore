@@ -18,3 +18,6 @@ appsettings.json
 appsettings.Development.json
 *.csproj.user
 *.csproj.user
+
+**/bin/
+**/obj/
