@@ -81,3 +81,4 @@ RecurringJob.AddOrUpdate<RegleJob>(
 );
 
 app.Run();
+public partial class Program { }
